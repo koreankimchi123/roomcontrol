@@ -1,0 +1,23 @@
+{
+  "online": true,
+  "light": {
+    "power": "off"
+  },
+  "aircon": {
+    "power": "on",
+    "mode": "dry"
+  },
+  "fan": {
+    "power": "on",
+    "lastAction": "power"
+  },
+  "sensor": {
+    "temperature": 23,
+    "humidity": 63.6
+  },
+  "updatedAt": "2026-07-11T19:39:02.393Z",
+  "power": "on",
+  "mode": "cool",
+  "temperature": 26.9,
+  "humidity": 58
+}
